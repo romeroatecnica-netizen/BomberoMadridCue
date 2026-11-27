@@ -1,0 +1,6 @@
+{
+  "name": "BomberoMadridCue — Entrenador de Test Bombero Ayuntamiento y Comunidad de Madrid con Retos",
+  "description": "Entrenador gamificado estilo Duolingo para test de oposiciones a Bombero del Ayuntamiento de Madrid y Comunidad de Madrid con repaso de fallos y retos compartibles por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
